@@ -1,1 +1,1 @@
-* Be able to start game and rest game.
+* Be able to start game and reset game.
