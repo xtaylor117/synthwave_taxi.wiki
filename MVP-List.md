@@ -1,0 +1,1 @@
+* Be able to start game and rest game.
